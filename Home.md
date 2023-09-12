@@ -6,7 +6,9 @@ nome = "gabs"
 println(nome)
 
 
+
 // pede-se ao usuário que coloque o valor do numero1
+
 
 
 print("Digite o valor de numero1: ")
@@ -31,6 +33,8 @@ nome = "gabs"
 println(nome)
 val nome2: String = "dudu"
 
+
 // enfim, mostramos o resultado ao usuario
+
 
 println("A soma do numero1 + numero2 é: $resultado")
